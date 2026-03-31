@@ -1,0 +1,26 @@
+# Entorno de desarrollo e IDE
+*.iml
+.gradle/
+local.properties
+/.idea/
+.DS_Store
+
+# Archivos de compilación generados
+build/
+*/build/
+app/build/
+app/release/
+
+# Archivos compilados y empaquetados
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Bases de datos temporales
+*.db
+
+# Keystores locales (seguridad)
+*.jks
+*.keystore

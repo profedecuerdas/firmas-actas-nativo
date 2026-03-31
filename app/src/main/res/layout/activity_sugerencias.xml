@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/textViewDocenteName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Estimados docentes de la Institución Educativa Remigio Antonio Cañarte,\n\nEsta aplicación pretende ser un aporte para facilitar la labor docente. Valoramos sus críticas constructivas, sugerencias y otros aportes que quieran hacer.\n\nPor favor, utilice el siguiente campo para redactar su sugerencia o crítica."
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/editTextSugerencia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Escriba su sugerencia aquí"
+        android:inputType="textMultiLine"
+        android:lines="5"
+        android:gravity="top"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/buttonEnviarSugerencia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enviar Sugerencia" />
+
+</LinearLayout>
